@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nombre-dark.svg"><img src="./assets/nombre-light.svg" width="307" alt="Gabriel"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nombre-dark.svg"><img src="./assets/nombre-light.svg" width="269" alt="MC4116"></picture>
 </p>
 
 <p align="center">
