@@ -41,7 +41,7 @@ A few of the commands, which also work in Spanish:
 - Kotlin and Jetpack Compose, for Android 8 and later.
 - GitHub Actions builds and publishes each release, and the app tells you when there is a new one.
 - In English and Spanish.
-- Free, with no ads, accounts or trackers. The [privacy policy](https://github.com/MC4116/minimo-descargas/blob/main/PRIVACIDAD.md#english) explains what goes online and why.
+- Free, with no ads or accounts. The [privacy policy](https://github.com/MC4116/minimo-descargas/blob/main/PRIVACIDAD.md#english) explains what goes online and why.
 
 ### Get in touch
 
